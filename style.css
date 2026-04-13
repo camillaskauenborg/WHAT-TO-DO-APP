@@ -1,0 +1,12 @@
+body {
+    background-color: #FADADD;
+}
+summary {
+    color: pink;
+    font-size:x-large;
+    padding: 15px;
+}
+.list {
+    font-size: larger;
+    color: pink;
+}
